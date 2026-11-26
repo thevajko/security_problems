@@ -1,0 +1,2 @@
+Toto je obsah súboru abc.txt.
+Skript ho vypísal z adresára data/files/.

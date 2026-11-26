@@ -1,0 +1,160 @@
+.navbar {
+    border-bottom: 1px solid grey;
+}
+
+.navbar-brand img {
+    width: 50px;
+}
+
+.dropdown-menu {
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+/* Úvodná stránka */
+.example-card {
+    border-top: 4px solid #b02a37;
+}
+
+.example-card .card-title a {
+    text-decoration: none;
+}
+
+.example-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background: #212529;
+    color: #fff;
+    font-weight: bold;
+}
+
+/* Prepínač režimov */
+.mode-switch .nav-link.mode-vuln.active,
+.mode-switch .nav-link.mode-report.active {
+    background: #dc3545;
+}
+
+.mode-switch .nav-link.mode-report.active {
+    background: #fd7e14;
+}
+
+.mode-switch .nav-link.mode-safe.active {
+    background: #198754;
+}
+
+/* Ukážky útokov (payloady) */
+a.payload {
+    display: inline-block;
+    margin: 2px 4px 2px 0;
+    padding: 1px 6px;
+    border: 1px solid #dc3545;
+    border-radius: 4px;
+    color: #b02a37;
+    font-family: var(--bs-font-monospace);
+    font-size: .8rem;
+    text-decoration: none;
+    word-break: break-all;
+}
+
+a.payload:hover {
+    background: #dc3545;
+    color: #fff;
+}
+
+/* Výpis kódu */
+.code-block {
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.code-block .code-title {
+    padding: 4px 10px;
+    font-size: .85rem;
+    font-weight: bold;
+    background: #e9ecef;
+}
+
+.code-block.code-vuln .code-title {
+    background: #f8d7da;
+    color: #842029;
+}
+
+.code-block.code-safe .code-title {
+    background: #d1e7dd;
+    color: #0f5132;
+}
+
+.code-block pre {
+    margin: 0;
+    padding: 10px;
+    background: #1e1e1e;
+    color: #e6e6e6;
+    font-size: .8rem;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+pre.output {
+    max-height: 400px;
+    overflow: auto;
+    padding: 10px;
+    background: #212529;
+    color: #20c997;
+    border-radius: 6px;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+.result-box {
+    background: #fff3cd;
+    min-height: 3.5rem;
+}
+
+/* Server útočníka */
+.attacker-page {
+    margin: -1rem calc(-.5 * var(--bs-gutter-x, 1.5rem));
+    padding: 1.5rem;
+    min-height: 80vh;
+    background: #1a1a1a;
+    color: #f1f1f1;
+}
+
+.attacker-page a {
+    color: #ff8a80;
+}
+
+/* Upload */
+.upload-thumb {
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+}
+
+/* Cieľ clickjackingu – tlačidlo na pevnej pozícii (stránka útočníka má pod ním svoje tlačidlo) */
+.clickjacking-target {
+    position: relative;
+    margin: 0;
+    padding: 16px;
+    height: 220px;
+}
+
+.clickjacking-target #delete-account {
+    position: absolute;
+    left: 16px;
+    top: 88px;
+}
+
+.clickjacking-target .alert {
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    top: 150px;
+    padding: 6px 10px;
+}
