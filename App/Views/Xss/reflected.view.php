@@ -4,7 +4,7 @@
 /** @var string|null $meno */
 
 $title = 'XSS – reflected';
-$slide = '16';
+$slide = '54';
 require __DIR__ . '/../_Partials/header.php';
 
 $payloads = ['Jano', '<b>Jano</b>', "<script>alert('Toto je XSS útok!')</script>",

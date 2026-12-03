@@ -9,7 +9,7 @@ use Framework\Http\Request;
 use Framework\Http\Responses\Response;
 
 /**
- * Slajdy 19–20 – Session hijacking, session fixation a bezpečné cookies.
+ * Slajdy 57–58 – Session hijacking, session fixation a bezpečné cookies.
  */
 class SessionController extends DemoController
 {

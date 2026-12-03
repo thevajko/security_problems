@@ -3,7 +3,7 @@
 /** @var string $mode */
 
 $title = 'XSS – DOM based';
-$slide = '15';
+$slide = '53';
 require __DIR__ . '/../_Partials/header.php';
 
 $payloads = ['Jano', '<b>Jano</b>', '<img src=x onerror=alert(document.cookie)>', '<script>alert(document.cookie)</script>',

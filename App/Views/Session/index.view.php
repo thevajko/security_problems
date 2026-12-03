@@ -9,7 +9,7 @@
 /** @var string|null $idBeforeLogin */
 
 $title = 'Session hijacking a bezpečné cookies';
-$slide = '19–20';
+$slide = '57–58';
 $modes = [];
 require __DIR__ . '/../_Partials/header.php';
 
@@ -44,7 +44,7 @@ $onOff = fn(bool $on, string $good, string $bad) => $on
         </div>
 
         <div class="card mb-3">
-            <div class="card-header">2. Príznaky session cookie (slajd 20)</div>
+            <div class="card-header">2. Príznaky session cookie (slajd 58)</div>
             <div class="card-body">
                 <div class="mb-2">HttpOnly + SameSite=Lax: <?= $onOff($secureFlags, 'zapnuté', 'vypnuté') ?></div>
                 <form method="post" action="<?= $link->url('session.flags') ?>" class="mb-2">

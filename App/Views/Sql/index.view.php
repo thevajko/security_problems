@@ -7,7 +7,7 @@
 /** @var string|null $error */
 
 $title = 'SQL injection';
-$slide = '11–12';
+$slide = '49–50';
 require __DIR__ . '/../_Partials/header.php';
 
 $payloads = [

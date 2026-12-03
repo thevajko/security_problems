@@ -7,7 +7,7 @@
 /** @var string $token */
 
 $title = 'Cross-site request forgery (CSRF)';
-$slide = '21';
+$slide = '59';
 require __DIR__ . '/../_Partials/header.php';
 
 // Stránka útočníka musí byť na inej „site“ – localhost a 127.0.0.1 sú pre prehliadač rôzne

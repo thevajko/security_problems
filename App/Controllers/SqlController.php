@@ -11,12 +11,12 @@ use Framework\Http\Responses\Response;
 use PDO;
 
 /**
- * Slajdy 11–13 – SQL injection.
+ * Slajdy 49–51 – SQL injection.
  */
 class SqlController extends DemoController
 {
     /**
-     * Slajd 12 – výpis zákazníka podľa ID.
+     * Slajd 50 – výpis zákazníka podľa ID.
      */
     public function index(Request $request): Response
     {
@@ -55,7 +55,7 @@ class SqlController extends DemoController
     }
 
     /**
-     * Slajd 13 – SQL injection pri prihlásení vo FW Vajíčko (chybné použitie getAll()).
+     * Slajd 51 – SQL injection pri prihlásení vo FW Vajíčko (chybné použitie getAll()).
      */
     public function login(Request $request): Response
     {

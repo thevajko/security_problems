@@ -8,7 +8,7 @@ use Framework\Http\Request;
 use Framework\Http\Responses\Response;
 
 /**
- * Slajd 22 – Chybná kontrola prístupu (IDOR – Insecure Direct Object Reference).
+ * Slajd 60 – Chybná kontrola prístupu (IDOR – Insecure Direct Object Reference).
  */
 class IdorController extends DemoController
 {

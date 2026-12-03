@@ -6,7 +6,7 @@ use Framework\Http\Request;
 use Framework\Http\Responses\Response;
 
 /**
- * Slajd 9 – OS command injection.
+ * Slajd 47 – OS command injection.
  */
 class CommandController extends DemoController
 {

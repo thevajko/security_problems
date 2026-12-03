@@ -8,7 +8,7 @@
 /** @var string|null $error */
 
 $title = 'Directory traversal';
-$slide = '10';
+$slide = '48';
 require __DIR__ . '/../_Partials/header.php';
 
 $payloads = ['../../../../../../etc/passwd', '../../App/Configuration.php', '../../docker/.env', '../../../../../../etc/os-release'];

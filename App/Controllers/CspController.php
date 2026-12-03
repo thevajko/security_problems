@@ -6,7 +6,7 @@ use Framework\Http\Request;
 use Framework\Http\Responses\Response;
 
 /**
- * Slajd 18 – Content Security Policy ako druhá vrstva obrany proti XSS.
+ * Slajd 56 – Content Security Policy ako druhá vrstva obrany proti XSS.
  *
  * Stránka obsahuje zámerne tú istú chybu ako reflected XSS (výpis bez escapovania). Mení sa len hlavička CSP.
  */

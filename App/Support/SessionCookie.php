@@ -3,7 +3,7 @@
 namespace App\Support;
 
 /**
- * Nastavenia session cookie pre ukážky session hijacking, session fixation a CSRF (slajdy 19–21).
+ * Nastavenia session cookie pre ukážky session hijacking, session fixation a CSRF (slajdy 57–59).
  *
  * Režim je uložený v obyčajných (nie session) cookies, aby prežil aj zmenu session ID.
  */

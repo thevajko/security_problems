@@ -6,7 +6,7 @@ use Framework\Http\Request;
 use Framework\Http\Responses\Response;
 
 /**
- * Slajd 25 – Bezpečnostné HTTP hlavičky a clickjacking.
+ * Slajd 67 – Bezpečnostné HTTP hlavičky a clickjacking.
  */
 class HeadersController extends DemoController
 {

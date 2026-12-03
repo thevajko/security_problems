@@ -4,7 +4,7 @@
 /** @var string $attackerUrl */
 
 $title = 'Bezpečnostné HTTP hlavičky a clickjacking';
-$slide = '25';
+$slide = '67';
 require __DIR__ . '/../_Partials/header.php';
 ?>
 <p>

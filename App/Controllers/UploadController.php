@@ -8,7 +8,7 @@ use Framework\Http\Request;
 use Framework\Http\Responses\Response;
 
 /**
- * Slajd 23 – Nebezpečné nahrávanie súborov.
+ * Slajd 61 – Nebezpečné nahrávanie súborov.
  */
 class UploadController extends DemoController
 {

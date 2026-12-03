@@ -7,7 +7,7 @@
 /** @var string|null $error */
 
 $title = 'OS command injection';
-$slide = '9';
+$slide = '47';
 require __DIR__ . '/../_Partials/header.php';
 
 $payloads = ['localhost', '127.0.0.1', 'localhost;ls -l', 'localhost;cat /etc/passwd', 'localhost && id',

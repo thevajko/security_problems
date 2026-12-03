@@ -5,7 +5,7 @@
 /** @var \App\Models\Post $post */
 
 $title = 'Chybná kontrola prístupu (IDOR)';
-$slide = '22';
+$slide = '60';
 $modeParams = ['id' => $post->getId()];
 require __DIR__ . '/../_Partials/header.php';
 $isOwner = $post->getUserId() === $user->getIdentity()->getId();

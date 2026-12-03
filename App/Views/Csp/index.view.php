@@ -7,7 +7,7 @@
 /** @var string $policy */
 
 $title = 'Content Security Policy (CSP)';
-$slide = '18';
+$slide = '56';
 $modes = ['vuln' => 'Bez CSP', 'report' => 'CSP Report-Only', 'safe' => 'CSP vynútená'];
 $modeParams = $meno !== null ? ['meno' => $meno] : [];
 require __DIR__ . '/../_Partials/header.php';
@@ -73,7 +73,7 @@ PHP;
         <div class="alert alert-info small mb-2">
             Prehliadač pri vynútenej CSP zablokuje:
             <ul class="mb-0">
-                <li>inline skripty aj atribúty <code>onerror</code>, <code>onclick</code>… (útok zo slajdu 15),</li>
+                <li>inline skripty aj atribúty <code>onerror</code>, <code>onclick</code>… (útok zo slajdu 53),</li>
                 <li>skripty z cudzích domén a <code>eval()</code>.</li>
             </ul>
         </div>

@@ -6,7 +6,7 @@ use Framework\Http\Request;
 use Framework\Http\Responses\Response;
 
 /**
- * Slajd 10 – Directory traversal.
+ * Slajd 48 – Directory traversal.
  */
 class TraversalController extends DemoController
 {

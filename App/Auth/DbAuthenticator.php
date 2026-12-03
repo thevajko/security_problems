@@ -12,7 +12,7 @@ use Framework\Auth\SessionAuthenticator;
 /**
  * Prihlásenie voči tabuľke users (bezpečná verzia – parametrizovaný dopyt a password_verify()).
  *
- * Kvôli ukážke session fixation (slajd 19) sa dá session_regenerate_id() po prihlásení vypnúť
+ * Kvôli ukážke session fixation (slajd 57) sa dá session_regenerate_id() po prihlásení vypnúť
  * na stránke „Session hijacking“ (cookie demo_regenerate=0).
  */
 class DbAuthenticator extends SessionAuthenticator
