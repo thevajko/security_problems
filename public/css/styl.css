@@ -1,3 +1,8 @@
+/* Väčšie písmo pre projekciu na prednáške – všetky rozmery Bootstrapu sú v rem, škálujú sa spolu */
+html {
+    font-size: 125%;
+}
+
 .navbar {
     border-bottom: 1px solid grey;
 }

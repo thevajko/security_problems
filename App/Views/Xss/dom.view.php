@@ -6,7 +6,7 @@ $title = 'XSS – DOM based';
 $slide = '15';
 require __DIR__ . '/../_Partials/header.php';
 
-$payloads = ['Jano', '<b>Jano</b>', "<img src=x onerror=alert('XSS')>", "<script>alert('XSS')</script>",
+$payloads = ['Jano', '<b>Jano</b>', '<img src=x onerror=alert(document.cookie)>', '<script>alert(document.cookie)</script>',
     "<img src=x onerror=\"document.body.style.background='red'\">"];
 ?>
 <p>

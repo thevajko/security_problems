@@ -8,7 +8,9 @@
 $view->setLayout(null);
 ?>
 <!DOCTYPE html>
-<html lang="sk">
+<!-- pevná veľkosť písma: tlačidlo musí sedieť presne nad tlačidlom na stránke útočníka -->
+<html lang="sk" style="font-size: 16px">
+
 <head>
     <meta charset="UTF-8">
     <title>Nastavenia účtu</title>

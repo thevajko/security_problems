@@ -1,3 +1,8 @@
+/* Väčšie písmo pre projekciu na prednáške */
+html {
+    font-size: 125%;
+}
+
 body {
     margin: 0;
     font-family: system-ui, sans-serif;
