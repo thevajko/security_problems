@@ -7,7 +7,7 @@ use Framework\Http\Request;
 use Framework\Http\Responses\Response;
 
 /**
- * Slajd 21 – Cross-site request forgery. Jednoduchá „banka“, zostatok účtu je uložený v session.
+ * Slajd 59 – Cross-site request forgery. Jednoduchá „banka“, zostatok účtu je uložený v session.
  */
 class CsrfController extends DemoController
 {
@@ -20,6 +20,8 @@ class CsrfController extends DemoController
 
     public function index(Request $request): Response
     {
+        // Zvolený režim si aplikácia pamätá na serveri – útočník ho nevie zmeniť parametrom v URL
+        $_SESSION['csrf.mode'] = $this->mode($request);
         return $this->html([
             'mode' => $this->mode($request),
             'balance' => $_SESSION['csrf.balance'] ?? self::START_BALANCE,
@@ -33,6 +35,10 @@ class CsrfController extends DemoController
      */
     public function transferVuln(Request $request): Response
     {
+        // V bezpečnej verzii aplikácie zraniteľný endpoint neexistuje
+        if (($_SESSION['csrf.mode'] ?? 'vuln') === 'safe') {
+            throw new HttpException(404, 'V bezpečnej verzii aplikácie zraniteľný endpoint transferVuln neexistuje.');
+        }
         $this->transfer($request, 'zraniteľný');
         return $this->redirect($this->url('csrf.index', ['mode' => 'vuln']));
     }
