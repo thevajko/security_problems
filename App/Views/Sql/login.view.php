@@ -6,6 +6,7 @@
 /** @var string|null $where */
 /** @var string|null $message */
 /** @var bool $success */
+/** @var bool $legit */
 /** @var array|null $foundUsers */
 
 $title = 'SQL injection vo FW Vajíčko';
@@ -56,7 +57,7 @@ $payload = "xxx' UNION SELECT id, login, (SELECT password FROM users WHERE login
             </table>
         <?php } ?>
         <?php if ($message) { ?>
-            <div class="alert <?= $success ? 'alert-danger' : 'alert-secondary' ?>"><?= e($message) ?></div>
+            <div class="alert <?= $success ? ($legit ? 'alert-success' : 'alert-danger') : 'alert-secondary' ?>"><?= e($message) ?></div>
         <?php } ?>
     </div>
     <div class="col-lg-6">

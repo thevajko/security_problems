@@ -64,6 +64,7 @@ class SqlController extends DemoController
         $where = null;
         $message = null;
         $success = false;
+        $legit = false;
         $foundUsers = null;
 
         if ($request->isPost()) {
@@ -85,6 +86,8 @@ class SqlController extends DemoController
                 if ($user !== null && password_verify($password, $user->getPassword())) {
                     DbAuthenticator::loginUser($this->app, $user);
                     $success = true;
+                    // legitímne prihlásenie: zadaný login presne zodpovedá prihlásenému používateľovi
+                    $legit = $login === $user->getLogin();
                     $message = "Prihlásenie úspešné – ste prihlásený ako „{$user->getLogin()}“ (id {$user->getId()}).";
                 } else {
                     $message = 'Nesprávny login alebo heslo.';
@@ -100,6 +103,7 @@ class SqlController extends DemoController
             'where' => $where,
             'message' => $message,
             'success' => $success,
+            'legit' => $legit,
             'foundUsers' => $foundUsers,
         ]);
     }
