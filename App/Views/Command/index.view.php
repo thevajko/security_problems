@@ -10,7 +10,7 @@ $title = 'OS command injection';
 $slide = '47';
 require __DIR__ . '/../_Partials/header.php';
 
-$payloads = ['localhost', '127.0.0.1', 'localhost;ls -l', 'localhost;cat /etc/passwd', 'localhost && id',
+$payloads = ['localhost', '127.0.0.1', 'localhost;ls -l', 'localhost;cat /etc/passwd',
     'x || cat ../App/Configuration.php'];
 ?>
 <p>
