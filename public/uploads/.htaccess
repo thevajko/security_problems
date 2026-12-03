@@ -1,0 +1,7 @@
+# ZÁMERNE ZRANITEĽNÁ KONFIGURÁCIA – len pre ukážku "nebezpečné nahrávanie súborov" (slajd 61).
+# Nikdy nepoužívajte na produkcii!
+#
+# Starý štýl AddHandler priradí PHP handler každému súboru, ktorý má ".php"
+# ako ľubovoľnú príponu – teda aj shell.php.jpg (dvojitá prípona / "falošný obrázok").
+# Moderné SetHandler s <FilesMatch "\.php$"> by spustilo len súbory končiace na .php.
+AddHandler application/x-httpd-php .php
